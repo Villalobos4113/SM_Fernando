@@ -1,0 +1,14 @@
+ssh colmi@10.10.2.173
+mkdir SM_Fernando
+cd SM_Fernando
+mkdir Dir1 Dir2
+mkdir Dir1/Dir11 Dir1/Dir12 Dir1/Dir13 Dir2/Dir21
+mkdir Dir1/Dir13/Dir131
+touch Dir1/Dir11/Ej1.txt
+touch Dir1/Dir12/Ej2.py
+touch Dir1/Dir13/Dir131/Ej3.txt
+touch Dir1/Dir13/Dir131/Datos.txt
+touch Dir2/Dir21/Arc1.txt
+touch Dir2/Dir21/Historial.txt
+touch tree_fernando.png
+tree

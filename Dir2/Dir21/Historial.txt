@@ -1,0 +1,16 @@
+  1938  cd itam/
+  1939  ls
+  1940  mkdir seminario-de-titulación
+  1941  cd seminario-de-titulación/
+  1942  clear
+  1943  touch prueba.txt
+  1944  ls
+  1945  nano prueba.txt 
+  1946  cat prueba.txt 
+  1947  del prueba.txt 
+  1948  rm prueba.txt 
+  1949  ls
+  1950  clear
+  1951  ifconfig
+  1952  sudo apt install net-tool
+  1953  ssh colmi@10.10.2.173
